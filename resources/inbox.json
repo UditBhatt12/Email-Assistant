@@ -1,0 +1,29 @@
+[
+  {
+    "id": "email_001",
+    "from": "manager@company.com",
+    "to": "udit@example.com",
+    "subject": "Q4 Roadmap Review Meeting",
+    "timestamp": "2026-12-01T10:15:00Z",
+    "is_read": true,
+    "body": "Hi Udit,\n\nCan we sync tomorrow at 3 PM to finalize the Q4 roadmap deliverables? Please let me know if that works or suggest another slot.\n\nBest,\nAlex"
+  },
+  {
+    "id": "email_002",
+    "from": "hr@company.com",
+    "to": "udit@example.com",
+    "subject": "Updated Holiday Calendar 2027",
+    "timestamp": "2026-12-01T14:30:00Z",
+    "is_read": false,
+    "body": "Hello Team,\n\nPlease find the updated 2027 company holiday calendar attached on the internal portal. Reach out to HR if you have any questions.\n\nThanks,\nPeople Ops"
+  },
+  {
+    "id": "email_003",
+    "from": "billing@cloudhost.io",
+    "to": "udit@example.com",
+    "subject": "Your November Invoice is Ready",
+    "timestamp": "2026-12-02T08:00:00Z",
+    "is_read": true,
+    "body": "Hi Udit,\n\nYour invoice #INV-2026-11 for $42.00 has been generated and will be auto-charged on December 5.\n\nRegards,\nCloudHost Billing"
+  }
+]
